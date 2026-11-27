@@ -1,11 +1,10 @@
 # Screenshot Mockup Studio
 
-![ Screenshot Mockup Studio — Dr Alfie Gordon](assets/promo/cover.jpg)
-
 **Your screens. A better stage.**
 
 Turn product screenshots into polished PNG mockups with layouts, backgrounds, device frames and a few thoughtful finishing touches. Download it, open it in a browser and make it yours.
 
+![Screenshot Mockup Studio with its original fictional examples](examples/studio.png)
 
 > **Hey, Alfie here.** I built this studio to make polished product mockups without opening a design tool. Start with the examples, find a look you love, then drop in your own screens. You'll leave with a ready-to-use PNG.
 >
@@ -21,8 +20,6 @@ Turn product screenshots into polished PNG mockups with layouts, backgrounds, de
 The **Getting started** button explains the workflow inside the app. Uploaded images are processed locally in memory. The tool does not send them to a server or save them after you close or reload the page.
 
 ## What you can make
-
-![Screenshot Mockup Studio with its original fictional examples](examples/studio.png)
 
 | Feature | What it does |
 |---|---|
