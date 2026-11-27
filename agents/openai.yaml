@@ -1,0 +1,4 @@
+interface:
+  display_name: "Screenshot Mockup Studio"
+  short_description: "Frame product screenshots and export polished PNGs"
+  default_prompt: "Use $screenshot-mockup-studio to help me choose a layout and finish for my product screenshots."
